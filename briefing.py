@@ -285,7 +285,7 @@ def generate_briefing_with_gemini(candidates: list[dict[str, Any]], today_str: s
 """
 
     last_err: Exception | None = None
-        for model_name in ("gemini-3.8-flash", "gemini-3.5-flash-lite"):
+    for model_name in ("gemini-3.8-flash", "gemini-3.5-flash-lite"):
         try:
             resp = client.models.generate_content(
                 model=model_name,
