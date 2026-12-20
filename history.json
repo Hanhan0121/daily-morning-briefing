@@ -1,31 +1,6 @@
 {
   "sent": [
     {
-      "date": "2026-12-05",
-      "title": "輝達延交財報向 SEC 認錯高層管理問題，黃仁勳調查案重創市場信心",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
-    },
-    {
-      "date": "2026-12-05",
-      "title": "輝達季報卡關疊加 OpenAI 增長停滯，費半崩跌 6.4% 引爆 AI 股拋售潮",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1Y1NNcXZiUm4wS1d3VlFPY1JicGdQTktuZkVMMzdZV2U2WjloZTJnVlNjcEdDUWxUTXFMT0dobzJOQnhETXlFN1ExSnFCeWNqWXduNzNUZk5hNHBWbEx3?oc=5"
-    },
-    {
-      "date": "2026-12-05",
-      "title": "台積電美廠投資累計達 2,650 億美元，第五座廠動土產能全面吃緊",
-      "url": "https://technews.tw/2026/12/05/tsmc-arizona-fab-21-p5/"
-    },
-    {
-      "date": "2026-12-05",
-      "title": "校園 AI 偵測工具準確率僅六成，非母語學生誤判率飆破六成引發公平爭議",
-      "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE54YkYxSmhBNkoyTjJSTGlPX1lCSG1nTFNFeEFmRTgzcUs5aHNCanZVX2tZM1gxcnAyeHc?oc=5"
-    },
-    {
-      "date": "2026-12-05",
-      "title": "國際獨立審查揭露：多數教育 AI 研究存在重大方法學缺陷與效果膨脹",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVWlGZGVMZnVIRjNIVjBkVU9xUWEtVUhENnMwWUIyVlZseElHbEhlemF1bzdnV1VUMmgtdTJFYVd1X1p3SXdxOHcxME1LRFVPVHVQbXhzVDNDTHBkWWR5dFRENmlJYWNiRGppYlBGcVBDUXV6ckI3ZVc0eWs4VnhFN3BMNkZicVVlaUxoRldRcmN2QUF4ekNMNEFUYjFWN0c3NzlfdllvODgyZzRqV0NsbkdZU2FKZjNYdVBWcE00MWZDcHFsaGxydWp5eVVoTGg4d3BXWDQ4RkpmWjN5T3k2X2tYaWdUc29DQWcyLUF3?oc=5"
-    },
-    {
       "date": "2026-12-06",
       "title": "台美股迎重大交易變革：盤中零股提前至 9 點開盤、美股 23 小時連線交易上路",
       "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxOb0x5QlpTbVNCT084STFHay1HaE5QSDBSS3ByQ3prOTNZaGZWS29RMmZsMFlaalQ3b0ZNTW1XMFRoN0w4ZWJrVmNsNm9pa3ZkNjR0RndnT2FFdENWMllaZXFZd1JLaEplN2ZZZ2hIQWxSbEJyUDJSWDNxRTZUWTdTUzBrOHFSYXQ0ZWhJOUlFSFFTZC1ETVExaUtBTDQxbTZHTERPYjRham1wckt5cVFhNmFCOXAtWXhyZGh0ZUJGZWJvS0docVN3MlE2RHNVa09JcU1RWXduRUh4ZDlLNDI5S3dlaGxRMmZoMU9MN2Z3aDd6bzgzdk9ubjEySUNlZjZSWEoybmpVTEcxQTdQdnh1SmRJSjRpd3R0YUJXQnR1Rm9PSTNPSV9YZW5sNWNfUEVWNVV1VFdmOTZZbVNCUEZpV2tqNVd0VzkzUnByM3V5VmgyeVlKbzZpd0xOSTFJMlZQMEFtWjFrOWxXaGFiZmJLNEFrZ0pTcFpFa3lnejI0TXc3a0NyWG1zNXN0dklvR0J3LTQ4T2VtR2FmalNiNTJGSTlQR2FDRm1NeXBGaDAtUS1kMUNMcVI3RGc0LVNTVExTbzI5ZUZsTVBWN1Rf?oc=5"
@@ -274,6 +249,31 @@
       "date": "2026-12-19",
       "title": "專家呼籲企業在 AI 接手例行工作後，應重新設計留給人類的複雜任務",
       "url": "https://finance.technews.tw/2026/12/19/when-ai-takes-the-routine-work-redesign-what-remains/"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "新創 Exa 靠預測下一個連結搶占 AI 搜尋新戰場",
+      "url": "https://technews.tw/2026/12/20/exa-valuation-7-billion-google-for-ai/"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Anthropic 發布受 Rust 啟發的程式語言 Rattle 支援機器碼層級驗證",
+      "url": "https://technews.tw/2026/12/20/anthropic-rust-inspired-programming-language-rattle-formal-verification/"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "新北市AI與數位學習成果亮眼 數位學習推動辦公室獲唯一卓越獎",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XeUJLRkM5bjZMYThCOWVXNXpBVndFTy13a0xEZ1E0dzk2RS1YZmFEZWd4WFBqRFpKaExUakI1MFJRN1VCaEJpUVF6R2dCdw?oc=5"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "台股轉向基本面檢驗勿追高 法人點出雙主軸應對農曆年前震盪",
+      "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQOENWemxGTVZxU1NPRFoyM3dHQ2dORElYMEozbW96d3V5WWRzNU1uVXVQMkl2S2NseURwRlh6NGhROVNUR2pJcU5ZaDdqQ1NlYjFTcTFMTUNRa1dzbDFGT0hSd0FkbzBMWlhrV0pEZUtUOERERGVxUzFfQlZPM19MM0dJNnZwamdxRWhCZ1RWRjRxX0x6N0xKNDNaV2xLcmEtbmQxQzFzOFdNT29JTXFXb2hSalBZU3FzRHZIYWQxTjl6R2VZaTRiY2VsYjhlWi1UMHA4RWdPZ3I0QW15Rk5Ta2dGblYzdFBqVndvblBjS0J5Q25FVXRhOHBiUTlMS0Y2ZmlLaW1URnN0LVFUMWxXeTFOYXE3eHVQMUtja3dncUNPV2tTSzQya2p3R2hlQWY0SVJwNVdvOHJlWlZmYU1pbmxlcnBjQlFVQURuVUMxaWg4NjBGLThPUWtBTkxXNE44ZzNiQndVMDJ2aEs0VlBnTnVyWFU2cmZybWpTNjFnRkZXb2RZTElkcmRLb2pOX01ra2hKTlJ2a0ZCRWpWTnJVR0lXTmtnZmpydldXa2NR?oc=5"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Meta AI 代理 Muse 登台 掀起零售與 AI 購物新浪潮",
+      "url": "https://finance.technews.tw/2026/12/20/meta-ai-muse-coupang-amazon-ai-shopping-agents/"
     }
   ]
 }
