@@ -1,31 +1,6 @@
 {
   "sent": [
     {
-      "date": "2026-12-10",
-      "title": "台股機器人概念股全面噴出！馬斯克喊出 2031 登火星與數十億台機器人願景",
-      "url": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxQZkNwLUVmVExlcjBxbXdFQjBKVjRjUy1DaEpGWWkwak11RVo3MGhGaXZoaWJSQkJtVE9taWk5TFZ5WjA4Mi00N2ZZR1JCdWtpeGVRNGJ1UzI1S3U0N0FPM19KVUhTTm8wcnVTMF80NDdrVzJvOGhUSzJuXzcwQXJEcGFJaHM1Vm84OWdNdGFGVnlaQTFTOVZkR2FyMFNSb3o0aUlSLVY4NlZwNVBETmRzOEo4ZU9GREhRRWNZYzBjOFNtOXZCUkNiVXJWcEw5OEdqRm02WUkwNHYxNzJPVjNQYVBZc09GUHctelZCWWJiTW14bC16cFVHU2FNVUlYV2xZZzNrQmJPdjlyclBfM2x1Wjl2R2ZqLXJOQzZKU1ZZM2cyeC1PY09Uak9vc3o4LWpUaEpNTWZCSFdOVHpIc19xN2hmdFlkMGZMbmw4aEZXempEeW9ScWJNSkh1cGxjVmlqdU4zdVpIU3RGX2txMEQ4V1lPczM2anlMMFlCRThrZklJZzVqcnJJSnlZUnJFQ1NlT2RldGZGN2l0OE0ybFh0a0diVUl1bW1pT1NReG5ROFRBTmlMeU1GOXVEaElaY2tHNXJFWjBmNlFVN2JJbnFzZFdqTnBpVmNEOGpTLUNVeTRkazVYZ3BmMjlaeVk1NlBGMm9FMDB4SHdkVmZLcWNaUXBwdTQzSXpuVl8yZEJYLUU3a05iT1ozVkNGM0hXVUtSaWgwdDZ3YVlRR2FQUjJxZ3hTME1IYkVIa1gtZm1LU1NuRk5jVlZ2V2g5WHplaFYtazA0YUZvMXI3UnRSRlE?oc=5"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Google 宣布 AI Ultra 方案正式支援主流程式編寫代理",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Muse AI 平台正式在台開放，提供免費 AI 代理與五項安全設定",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZV283UHNadC1HdXRyYnRFbjVPWkNGRkZQQmo2ZXdBa0tPczQtb2w2UG5TaUlpMjJlc3NLQ1RLUldRMHlBR1A2N09VcHpfeEd2U05fbldYcGNISjA?oc=5"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "美國聯準會宣布降息一碼，力求通膨穩健降回 2% 目標",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oWnE5Si1OQVZRUXhiTHcxQ19mc2pVU3hnVHk0ZVlzdWpTZDFWU3pDUmVHU0hpTWpGLTBDNzRhbENvZ1JrSlRReGUwdHhCVk0?oc=5"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "工業雷射大廠創浦擴大台灣團隊，深化 ASML EUV 合作直指 8 至 10 年技術藍圖",
-      "url": "https://technews.tw/2026/12/10/trumpf-taiwan-patrick-kemnitz/"
-    },
-    {
       "date": "2026-12-12",
       "title": "OpenAI 發表新一代旗艦模型 GPT-6.3 Astra，鎖定高難度複雜任務",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra"
@@ -274,6 +249,31 @@
       "date": "2026-12-24",
       "title": "AWS 發布 AI 時代教育科技資安指引：應對模型漏洞與學生隱私新威脅",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ21YN0pYTk83OTlqZndhQ0JuQkRZWkZDZU9mNHd6SU14UHBIVkdKSldNczg5TzJndElSYkpNeGNqZnlMVlI0VVVwTzFXM3dXeHVsTWVxdndpTldrbTZaY0EzSnh3U0FMLU1MRmFKUzM5U0ZQd21QempaTmpZQW1jSHJ6enB1bnBNbkhVdE1ScmpWMGRXdmhTdEVXN3cwdVlRTXNzak16YXRUYjJtbXBDRDdtN3A"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "微軟揭露駭客 AI 代理實戰紀錄：5天狂攻25個金融主機僅花30美元",
+      "url": "https://infosecu.technews.tw/2026/12/25/what-agentic-attackers-own-conversations-reveal/"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "熱門待辦 App Things 正式整合 ChatGPT 與 Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "興大攜手三家企業展現數位轉型成果：從烘焙職人到 AI 創新人才",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FM3prYnFOQlVmQlBabWRKYk53OEhNMVl1OXU4Qlc2WHB1Tld6S0UwNmtiUGdoNTdLc0dPU1JIN00xX0owUVl6bmxRUTI4M19HQUJXMmFnNGU?oc=5"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "台積電高層真金白銀表態：5名董事、副總及家屬砸逾4,400萬買股",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FUnE3LThteEhEaUtnX250SVVuaUJqQmpmNS1WWl9xbHBOb09kRWJHWlBlV05LWEY4RFN1dUtGcFN3M2FHMmVxOTliQWhTVXVtazlPMVJVR1BTSkE?oc=5"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "台股聖誕夜大反攻奪回38K！國家隊砸1.29億搶進正2與特定 ETF",
+      "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxPZzFlT1h0X1ZxN0h2ekx6SmFkVVhtdmNyeWVUYWtmSHlzVGtMTFkyaWJ5NUdpdVlYRDR5VG9HU21zNHJ5WnIweVJBdW1EcW9KQk5GY3M5ckxqXzlsUE5kVXlwMk50YlQ5Y29DdEVXWmxnZTZvSVhDbFdOSmQwSkpRMkduSmY4RXhzbV9ZN01HaGduX3dGNGx2Y0VRSzQ5bXkxOVNqeXBhOThqYWJUdW9uNEtESkZnR0tNOV9STTItS3dNZzZJRnBhQ3UwdzN6X1pxUFhFSTFaMEZXMW01MXlwUmhCVjZ6QVBPNnZBX21ZNXhoV0lpVnpzTlhDZE9NWDZuSWNteDF3a1VleEg0enozdmRrendzSS1ONEdBTWhrTldwMXpMZElwbEhzZlR1enVyMDFRcURhUWRQSVY0TktpU01TUG9sTTBlYVNjMmduOU1CX0IxRnlUQkhXVDN2X3FnbmRnV2g1bmIxbnVKUno5dEtJSlRINDViYTlRMmItRkRWdnVrQ0J3TjJ4Q0tlV2FVY1h1ci1abGNudURlT0Vn?oc=5"
     }
   ]
 }
